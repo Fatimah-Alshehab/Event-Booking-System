@@ -1,2 +1,18 @@
-# Event-Booking-System
-A JavaFX-based Event Booking System that allows users and admins to manage events. The system supports login authentication, event creation, editing, deletion, and structured event visualization with details such as date, time, and capacity.
+# Event Booking System 🎟️
+
+A JavaFX-based desktop application for managing and booking events.
+
+## Features
+- User/Admin login system
+- Create, edit, and delete events
+- Display upcoming and previous events
+- Event details: title, category, date, time, location, capacity
+
+## Technologies
+- Java
+- JavaFX
+- Maven
+
+## How to Run
+```bash
+mvn javafx:run
